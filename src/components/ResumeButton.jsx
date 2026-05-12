@@ -1,24 +1,17 @@
 import { motion } from "framer-motion";
 
-function ResumeButton() {
+
+    
+      // Inside ResumeButton.jsx
+const ResumeButton = () => {
   return (
-    <motion.a
-      href="/resume.pdf"
-      download
-      whileHover={{ scale: 1.1 }}
-      whileTap={{ scale: 0.9 }}
-      style={{
-        padding: "12px 20px",
-        borderRadius: "10px",
-        background: "#4f46e5",
-        color: "white",
-        textDecoration: "none",
-        display: "inline-block"
-      }}
-    >
-      Download Resume 📄
-    </motion.a>
+    <div className="flex justify-center w-full py-10"> 
+      <button className="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full transition-all duration-300 shadow-lg flex items-center gap-2">
+        Download Resume 📄
+      </button>
+    </div>
   );
-}
+};
 
 export default ResumeButton;
+    
